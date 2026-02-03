@@ -6,8 +6,9 @@
   },
 
   "server": {
-    "ip": "Tyrox_x.aternos.me", 
-    "port": 48211,   
+    "ip": "playcleaner.aternos.me"
+, 
+    "port": 43399,   
     "version": "1.12.1"   
   },
 
